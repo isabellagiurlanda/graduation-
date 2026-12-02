@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Isabella Grace Giurlanda · Class of 2026</title>
+
+  <!-- Google Fonts: Cormorant Garamond (editorial serif) + Montserrat (clean sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Montserrat', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            ink: '#111111',
+            muted: '#666666',
+            surfaceSoft: '#FAF9F7',
+            borderWarm: '#EAE6E1',
+            maroon: '#8C1D40',
+            maroonSoft: '#F7EEF1',
+            gold: '#C99A2E',
+            goldAccent: '#FFC627',
+            goldSoft: '#FDF8EA',
+            goldBorder: '#E6D5A7',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    * {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .tab-animate {
+      animation: fadeSlideUp 0.24s ease;
+    }
+
+    .safe-bottom {
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    .safe-top {
+      padding-top: max(16px, env(safe-area-inset-top, 16px));
+    }
+  </style>
+</head>
+<body class="bg-white text-ink font-sans antialiased min-h-screen pb-28">
+  <!-- Main Mobile-First App Container -->
+  <main class="max-w-[480px] mx-auto px-5 pt-7 pb-8">
+
+    <!-- ========================================== -->
+    <!-- TAB 1: HOME                                -->
+    <!-- ========================================== -->
+    <section id="tab-home" class="tab-view tab-animate">
+      <header class="text-center pt-2">
+        <p class="text-[11px] font-medium tracking-[0.18em] uppercase text-maroon mb-2.5">
+          Class of 2026 &middot; Arizona State University
+        </p>
+        <h1 class="font-serif text-[38px] font-medium leading-[1.08] tracking-[-0.01em] text-ink mb-3">
+          Isabella Grace Giurlanda
+        </h1>
+        <p class="text-[11px] font-medium tracking-[0.14em] uppercase text-muted mb-3.5">
+          B.S. in Digital Marketing &middot; W. P. Carey School of Business
+        </p>
+        <div class="w-11 h-[1.5px] mx-auto mb-5 bg-gradient-to-r from-maroon to-goldAccent rounded-full"></div>
+        <p class="font-serif italic text-[19px] text-muted mb-6">
+          Thank you for celebrating this milestone with me.
+        </p>
+
+        <!-- Hero Portrait (images/K47A7173.jpg) -->
+        <button
+          type="button"
+          onclick="openLightbox('hero', 0)"
+          class="w-full block aspect-[4/5] rounded-[18px] border border-borderWarm bg-surfaceSoft overflow-hidden mb-2 transition active:scale-[0.99]"
+        >
+          <img
+            src="images/K47A7173.jpg"
+            alt="Isabella Grace Giurlanda wearing her First Generation ASU stole at golden hour"
+            class="w-full h-full object-cover object-top"
+            onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+          />
+          <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+            <span class="text-[10px] tracking-[0.14em] uppercase text-maroon/70 mb-1">Home Portrait</span>
+            <span class="text-[11px] font-medium text-ink">images/K47A7173.jpg</span>
+            <span class="text-[10px] text-muted mt-0.5">Loads automatically once uploaded to GitHub</span>
+          </div>
+        </button>
+      </header>
+
+      <!-- Quick Access Section -->
+      <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-muted text-center mt-8 mb-4">
+        Quick Access
+      </p>
+
+      <div class="flex flex-col gap-3">
+        <!-- Quick Access 1: Ceremonies & Celebrations -->
+        <button
+          type="button"
+          onclick="switchTab('day')"
+          class="w-full bg-white border border-borderWarm rounded-[18px] p-4 flex items-center gap-3.5 text-left transition active:scale-[0.985] hover:border-maroon/30"
+        >
+          <div class="w-11 h-11 rounded-xl bg-maroon text-white flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="font-serif text-[22px] font-medium text-ink leading-tight mb-0.5">
+              Ceremonies &amp; Celebrations
+            </div>
+            <div class="text-xs text-muted">
+              ASU ceremonies, BBQ, dinner &amp; RSVP
+            </div>
+          </div>
+          <span class="text-maroon/70 text-xl leading-none">&rsaquo;</span>
+        </button>
+
+        <!-- Quick Access 2: Send Some Love -->
+        <button
+          type="button"
+          onclick="switchTab('love')"
+          class="w-full bg-white border border-goldBorder rounded-[18px] p-4 flex items-center gap-3.5 text-left transition active:scale-[0.985] hover:border-gold"
+        >
+          <div class="w-11 h-11 rounded-xl bg-goldSoft border border-goldBorder text-maroon flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="font-serif text-[22px] font-medium text-ink leading-tight mb-0.5">
+              Send Some Love
+            </div>
+            <div class="text-xs text-muted">
+              Send Bella a private note or grad gift
+            </div>
+          </div>
+          <span class="text-maroon/70 text-xl leading-none">&rsaquo;</span>
+        </button>
+
+        <!-- Quick Access Row: Gallery + What's Next? -->
+        <div class="grid grid-cols-2 gap-3">
+          <button
+            type="button"
+            onclick="switchTab('gallery')"
+            class="bg-white border border-borderWarm rounded-[18px] p-4 flex flex-col items-start gap-3 text-left transition active:scale-[0.985] hover:border-maroon/30"
+          >
+            <div class="w-10 h-10 rounded-xl bg-surfaceSoft border border-borderWarm text-maroon flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-serif text-[22px] font-medium text-ink leading-tight mb-0.5">
+                Gallery
+              </div>
+              <div class="text-xs text-muted">Graduation photos</div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onclick="switchTab('next')"
+            class="bg-white border border-borderWarm rounded-[18px] p-4 flex flex-col items-start gap-3 text-left transition active:scale-[0.985] hover:border-maroon/30"
+          >
+            <div class="w-10 h-10 rounded-xl bg-surfaceSoft border border-borderWarm text-maroon flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-serif text-[22px] font-medium text-ink leading-tight mb-0.5">
+                What’s Next?
+              </div>
+              <div class="text-xs text-muted">Bio, plans &amp; engagement</div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: CEREMONIES & CELEBRATIONS           -->
+    <!-- ========================================== -->
+    <section id="tab-day" class="tab-view hidden">
+      <h2 class="font-serif text-[34px] font-medium text-ink leading-tight mb-2">
+        Ceremonies &amp; Celebrations
+      </h2>
+      <p class="text-[13px] text-muted mb-8">
+        All times are in Arizona Time (MST).
+      </p>
+
+      <!-- SECTION 1: ASU CEREMONIES -->
+      <div class="flex items-center gap-3 mb-4">
+        <span class="text-[11px] font-semibold tracking-[0.18em] uppercase text-maroon">
+          ASU Ceremonies
+        </span>
+        <div class="flex-1 h-px bg-borderWarm"></div>
+      </div>
+
+      <!-- Clear Bag Policy Callout -->
+      <div class="flex items-center gap-3 rounded-2xl bg-surfaceSoft border border-borderWarm px-4 py-3 mb-5">
+        <div class="w-7 h-7 rounded-full bg-goldSoft border border-goldBorder text-[#7C5C10] flex items-center justify-center shrink-0">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+        </div>
+        <p class="text-[12px] text-muted leading-snug">
+          <strong class="text-ink font-medium">Clear Bag Policy:</strong> ASU venues enforce a clear bag policy for all graduation ceremonies.
+        </p>
+      </div>
+
+      <!-- Card 1: Monday Undergraduate Commencement -->
+      <article class="bg-white border border-borderWarm rounded-[18px] py-[26px] px-[22px] mb-5">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-maroon bg-maroonSoft px-3 py-1 rounded-full mb-3.5">
+          Monday &middot; Dec 14, 2026
+        </span>
+        <h3 class="font-serif text-[26px] font-medium leading-snug text-ink mb-4">
+          University Undergraduate Commencement
+        </h3>
+        <div class="space-y-3.5 text-[13.5px] text-muted leading-[1.75]">
+          <p><strong class="text-ink font-medium">Time:</strong> 2:00 p.m. (Gates open at 12:30 p.m.)</p>
+          <div>
+            <p><strong class="text-ink font-medium">Location:</strong> Mountain America Stadium, Frank Kush Field</p>
+            <div class="mt-2">
+              <a
+                href="https://maps.google.com/?q=Mountain+America+Stadium+Tempe+AZ"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-borderWarm bg-surfaceSoft text-[11px] font-medium tracking-[0.06em] uppercase text-maroon hover:border-maroon/40 transition"
+              >
+                <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Directions
+              </a>
+            </div>
+          </div>
+          <p><strong class="text-ink font-medium">Tickets:</strong> No guest tickets required</p>
+        </div>
+        <div class="flex flex-wrap gap-2.5 mt-[22px]">
+          <a
+            href="https://graduation.asu.edu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 min-w-[130px] inline-flex items-center justify-center py-3 px-4 rounded-xl border border-borderWarm bg-white text-ink text-xs font-medium tracking-[0.06em] uppercase transition active:opacity-80 hover:border-ink/30"
+          >
+            ASU Ceremony Info
+          </a>
+          <a
+            href="https://video.ibm.com/asutv"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 min-w-[130px] inline-flex items-center justify-center py-3 px-4 rounded-xl border border-maroon bg-maroon text-white text-xs font-medium tracking-[0.06em] uppercase transition active:opacity-85 hover:bg-maroon/90"
+          >
+            Watch Livestream
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2: Wednesday W. P. Carey Convocation -->
+      <article class="bg-white border border-borderWarm rounded-[18px] py-[26px] px-[22px] mb-10">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-maroon bg-maroonSoft px-3 py-1 rounded-full mb-3.5">
+          Wednesday &middot; Dec 16, 2026
+        </span>
+        <h3 class="font-serif text-[26px] font-medium leading-snug text-ink mb-4">
+          W. P. Carey School of Business Convocation
+        </h3>
+        <div class="space-y-3.5 text-[13.5px] text-muted leading-[1.75]">
+          <p><strong class="text-ink font-medium">Time:</strong> 2:00 p.m. – 4:00 p.m.</p>
+          <div>
+            <p><strong class="text-ink font-medium">Location:</strong> Desert Financial Arena, Tempe Campus</p>
+            <div class="mt-2">
+              <a
+                href="https://maps.google.com/?q=Desert+Financial+Arena+Tempe+AZ"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-borderWarm bg-surfaceSoft text-[11px] font-medium tracking-[0.06em] uppercase text-maroon hover:border-maroon/40 transition"
+              >
+                <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Directions
+              </a>
+            </div>
+          </div>
+          <p><strong class="text-ink font-medium">Note:</strong> Individual names are called &amp; graduates walk the stage</p>
+        </div>
+        <div class="flex flex-wrap gap-2.5 mt-[22px]">
+          <a
+            href="https://graduation.asu.edu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 min-w-[130px] inline-flex items-center justify-center py-3 px-4 rounded-xl border border-borderWarm bg-white text-ink text-xs font-medium tracking-[0.06em] uppercase transition active:opacity-80 hover:border-ink/30"
+          >
+            ASU Ceremony Info
+          </a>
+          <a
+            href="https://video.ibm.com/asutv"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 min-w-[130px] inline-flex items-center justify-center py-3 px-4 rounded-xl border border-maroon bg-maroon text-white text-xs font-medium tracking-[0.06em] uppercase transition active:opacity-85 hover:bg-maroon/90"
+          >
+            Watch Livestream
+          </a>
+        </div>
+      </article>
+
+      <!-- SECTION 2: CELEBRATIONS -->
+      <div class="flex items-center gap-3 mb-5">
+        <span class="text-[11px] font-semibold tracking-[0.18em] uppercase text-[#7C5C10]">
+          Celebrations
+        </span>
+        <div class="flex-1 h-px bg-goldBorder/70"></div>
+      </div>
+
+      <!-- Card 3: Family & Friends Grad BBQ -->
+      <article class="bg-white border border-goldBorder rounded-[18px] py-[26px] px-[22px] mb-5">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-[#7C5C10] bg-goldSoft px-3 py-1 rounded-full mb-3.5">
+          Sunday &middot; Dec 13, 2026
+        </span>
+        <h3 class="font-serif text-[26px] font-medium leading-snug text-ink mb-4">
+          Family &amp; Friends Grad BBQ
+        </h3>
+        <div class="space-y-3.5 text-[13.5px] text-muted leading-[1.75]">
+          <p><strong class="text-ink font-medium">Time:</strong> Starting at 12:00 p.m.</p>
+          <p><strong class="text-ink font-medium">Location:</strong> Grandma’s house in Anthem (RSVP for address)</p>
+          <p><strong class="text-ink font-medium">Details:</strong> Just bring yourself! Food and drinks provided.</p>
+        </div>
+        <div class="mt-[22px]">
+          <a
+            href="sms:+19288560248?&body=Hi%20Bella!%20RSVPing%20for%20the%20Grad%20BBQ%20%E2%80%94%20Name(s)%3A%20"
+            class="w-full inline-flex items-center justify-center py-3.5 px-4 rounded-xl border border-maroon bg-maroon text-white text-xs font-medium tracking-[0.08em] uppercase transition active:opacity-85 hover:bg-maroon/90"
+          >
+            TEXT BELLA TO RSVP
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 4: Post-Graduation Dinner & Drinks -->
+      <article class="bg-white border border-goldBorder rounded-[18px] py-[26px] px-[22px]">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-[#7C5C10] bg-goldSoft px-3 py-1 rounded-full mb-3.5">
+          After Graduation
+        </span>
+        <h3 class="font-serif text-[26px] font-medium leading-snug text-ink mb-4">
+          Celebration Dinner &amp; Drinks
+        </h3>
+        <div class="space-y-3.5 text-[13.5px] text-muted leading-[1.75]">
+          <p><strong class="text-ink font-medium">Time:</strong> 6:00 p.m. (Following graduation)</p>
+          <p><strong class="text-ink font-medium">Location:</strong> TBD</p>
+          <p>Join Bella after graduation to celebrate—please text to RSVP!</p>
+        </div>
+        <div class="mt-[22px]">
+          <a
+            href="sms:+19288560248?&body=Hi%20Bella!%20RSVPing%20for%20Graduation%20Dinner%20%26%20Drinks%20%E2%80%94%20Name(s)%3A%20"
+            class="w-full inline-flex items-center justify-center py-3.5 px-4 rounded-xl border border-maroon bg-maroon text-white text-xs font-medium tracking-[0.08em] uppercase transition active:opacity-85 hover:bg-maroon/90"
+          >
+            TEXT BELLA TO RSVP
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: SEND LOVE (PRIVATE NOTE & VENMO)    -->
+    <!-- ========================================== -->
+    <section id="tab-love" class="tab-view hidden">
+      <h2 class="font-serif text-[34px] font-medium text-ink leading-tight mb-1.5">
+        Send Your Grad Some Love
+      </h2>
+      <p class="text-[13px] text-muted mb-6">
+        Your words are truly the greatest gift. Leave a private note for Isabella or send a graduation gift.
+      </p>
+
+      <!-- Card 1: Private Message Form -->
+      <article class="bg-white border border-borderWarm rounded-[18px] p-5 mb-4">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-maroon bg-maroonSoft px-2.5 py-1 rounded-full mb-2.5">
+          Private Note
+        </span>
+        <h3 class="font-serif text-[25px] font-medium leading-snug text-ink mb-1.5">
+          Write a Message
+        </h3>
+        <p class="text-[13px] text-muted mb-4">
+          Messages are completely private and sent straight to Isabella's inbox.
+        </p>
+
+        <!-- Formspree Private Message Endpoint -->
+        <form id="private-message-form" action="https://formspree.io/f/xzerlkra" method="POST" class="space-y-3.5">
+          <div>
+            <label for="sender-name" class="block text-[11px] font-semibold tracking-[0.1em] uppercase text-muted mb-1.5">
+              Your Name (Optional)
+            </label>
+            <input
+              type="text"
+              id="sender-name"
+              name="name"
+              placeholder="Sign your name if you'd like, or leave blank to send anonymously"
+              class="w-full px-3.5 py-3 rounded-xl border border-borderWarm bg-surfaceSoft text-sm text-ink placeholder:text-muted/70 focus:outline-none focus:border-maroon focus:bg-white transition"
+            />
+          </div>
+
+          <div>
+            <label for="sender-message" class="block text-[11px] font-semibold tracking-[0.1em] uppercase text-muted mb-1.5">
+              Message
+            </label>
+            <textarea
+              id="sender-message"
+              name="message"
+              required
+              rows="4"
+              placeholder="Write a note, favorite memory, or piece of advice..."
+              class="w-full px-3.5 py-3 rounded-xl border border-borderWarm bg-surfaceSoft text-sm text-ink placeholder:text-muted/70 focus:outline-none focus:border-maroon focus:bg-white transition resize-y"
+            ></textarea>
+          </div>
+
+          <button
+            id="submit-message-btn"
+            type="submit"
+            class="w-full inline-flex items-center justify-center py-3.5 px-4 rounded-xl border border-maroon bg-maroon text-white text-xs font-medium tracking-[0.08em] uppercase transition active:opacity-85 hover:bg-maroon/90 disabled:opacity-60"
+          >
+            Send Private Message
+          </button>
+
+          <!-- Inline Form Status Confirmation -->
+          <div
+            id="form-preview-confirmation"
+            role="status"
+            class="hidden rounded-xl bg-maroonSoft border border-maroon/20 px-4 py-3 text-xs text-maroon font-medium text-center"
+          >
+            Thank you! Your private note has been sent straight to Bella.
+          </div>
+        </form>
+      </article>
+
+      <!-- Card 2: Venmo -->
+      <article id="venmo-card" class="bg-white border border-goldBorder rounded-[18px] p-5 scroll-mt-6">
+        <h3 class="font-serif text-[25px] font-medium leading-snug text-ink mb-2">
+          Venmo
+        </h3>
+        <p class="text-[13px] text-muted leading-relaxed">
+          No gifts are expected, just grateful to celebrate with you! For those who have asked, here is my Venmo.
+        </p>
+        <div class="flex flex-wrap gap-2.5 mt-4">
+          <a
+            href="https://venmo.com/u/isabella-giurlanda"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 min-w-[130px] inline-flex items-center justify-center py-3 px-4 rounded-xl border border-maroon bg-maroon text-white text-xs font-medium tracking-[0.06em] uppercase transition active:opacity-85 hover:bg-maroon/90"
+          >
+            Open Venmo
+          </a>
+          <button
+            type="button"
+            onclick="copyVenmo('@isabella-giurlanda')"
+            class="flex-1 min-w-[130px] inline-flex items-center justify-center py-3 px-4 rounded-xl border border-goldBorder bg-goldSoft text-[#6B4E0C] text-xs font-medium tracking-[0.06em] uppercase transition active:opacity-85 hover:border-gold"
+          >
+            Copy @Handle
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 4: GALLERY (EDITORIAL COLLAGE)         -->
+    <!-- ========================================== -->
+    <section id="tab-gallery" class="tab-view hidden">
+      <h2 class="font-serif text-[34px] font-medium text-ink leading-tight mb-1.5">
+        Gallery
+      </h2>
+      <p class="text-[13px] text-muted mb-6">
+        Moments from Arizona State University &mdash; tap any photo to view full screen.
+      </p>
+
+      <div class="space-y-4 pb-4">
+        <!-- Frame 1: Wide Gold-Bordered Feature (Landscape - K47A7223.jpg) -->
+        <button
+          type="button"
+          onclick="openLightbox('gallery', 0)"
+          class="w-full block text-left group focus:outline-none"
+        >
+          <div class="w-full aspect-[3/2] rounded-[18px] border border-goldBorder bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+            <img
+              src="images/K47A7223.jpg"
+              alt="Bodee lifting Bella while holding both ASU graduation caps at sunset"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+              <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-1">01 &middot; Wide Feature</span>
+              <span class="text-[11px] font-medium text-ink">images/K47A7223.jpg</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Frames 2, 3, 4: Asymmetric Editorial Bento Row (Portraits) -->
+        <div class="grid grid-cols-12 gap-3">
+          <!-- Frame 2: Tall Portrait (K47A7179.jpg) -->
+          <button
+            type="button"
+            onclick="openLightbox('gallery', 1)"
+            class="col-span-7 block text-left group focus:outline-none"
+          >
+            <div class="w-full h-full min-h-[250px] rounded-[18px] border border-borderWarm bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+              <img
+                src="images/K47A7179.jpg"
+                alt="Bella walking toward the Superstition Mountains with maroon gown over shoulder"
+                class="w-full h-full object-cover"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-3 text-center">
+                <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-1">02 &middot; Portrait</span>
+                <span class="text-[11px] font-medium text-ink">images/K47A7179.jpg</span>
+              </div>
+            </div>
+          </button>
+
+          <div class="col-span-5 flex flex-col gap-3">
+            <!-- Frame 3: Square-Cropped Portrait (K47A7006.jpg) -->
+            <button
+              type="button"
+              onclick="openLightbox('gallery', 2)"
+              class="w-full block text-left group focus:outline-none"
+            >
+              <div class="w-full aspect-square rounded-[16px] border border-borderWarm bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+                <img
+                  src="images/K47A7006.jpg"
+                  alt="Bella kneeling in white dress holding maroon graduation cap"
+                  class="w-full h-full object-cover object-top"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-2 text-center">
+                  <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-0.5">03</span>
+                  <span class="text-[10px] font-medium text-ink">K47A7006.jpg</span>
+                </div>
+              </div>
+            </button>
+
+            <!-- Frame 4: Square-Cropped Portrait (K47A6972.jpg) -->
+            <button
+              type="button"
+              onclick="openLightbox('gallery', 3)"
+              class="w-full block text-left group focus:outline-none"
+            >
+              <div class="w-full aspect-square rounded-[16px] border border-goldBorder bg-goldSoft/40 overflow-hidden transition group-active:scale-[0.99]">
+                <img
+                  src="images/K47A6972.jpg"
+                  alt="Bella smiling in white dress with saguaros and mountains behind her"
+                  class="w-full h-full object-cover object-top"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-2 text-center">
+                  <span class="text-[10px] tracking-[0.16em] uppercase text-[#7C5C10] mb-0.5">04</span>
+                  <span class="text-[10px] font-medium text-ink">K47A6972.jpg</span>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Frame 5: Matted Polaroid-Style Feature (Landscape - K47A6820.jpg) -->
+        <button
+          type="button"
+          onclick="openLightbox('gallery', 4)"
+          class="w-full block text-left group focus:outline-none"
+        >
+          <div class="bg-white border border-borderWarm rounded-[20px] p-3 pb-4 shadow-[0_2px_12px_rgba(17,17,17,0.03)] transition group-active:scale-[0.99]">
+            <div class="w-full aspect-[3/2] rounded-[12px] border border-borderWarm/70 bg-surfaceSoft overflow-hidden mb-3">
+              <img
+                src="images/K47A6820.jpg"
+                alt="Bella smiling in maroon gown holding her First Generation ASU stole"
+                class="w-full h-full object-cover"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+                <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-1">05 &middot; Matted Frame</span>
+                <span class="text-[11px] font-medium text-ink">images/K47A6820.jpg</span>
+              </div>
+            </div>
+            <p class="font-serif italic text-[17px] text-center text-muted">
+              First Generation &middot; Class of 2026
+            </p>
+          </div>
+        </button>
+
+        <!-- Frames 6 & 7: Staggered Magazine Pair (Portraits - K47A7204.jpg & K47A7191.jpg) -->
+        <div class="grid grid-cols-2 gap-3 pb-2">
+          <button
+            type="button"
+            onclick="openLightbox('gallery', 5)"
+            class="w-full block text-left group focus:outline-none"
+          >
+            <div class="w-full aspect-[3/4] rounded-[18px] border border-borderWarm bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+              <img
+                src="images/K47A7204.jpg"
+                alt="Black and white photo of Bodee twirling Bella in their ASU stoles"
+                class="w-full h-full object-cover object-top"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-2 text-center">
+                <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-1">06</span>
+                <span class="text-[10px] font-medium text-ink">K47A7204.jpg</span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onclick="openLightbox('gallery', 6)"
+            class="w-full block text-left mt-6 group focus:outline-none"
+          >
+            <div class="w-full aspect-[3/4] rounded-[18px] border border-borderWarm bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+              <img
+                src="images/K47A7191.jpg"
+                alt="Bodee kissing Bella on the forehead at golden hour in ASU stoles"
+                class="w-full h-full object-cover object-top"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-2 text-center">
+                <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-1">07</span>
+                <span class="text-[10px] font-medium text-ink">K47A7191.jpg</span>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Frame 8: Editorial Vertical Feature (Portrait - K47A6899.jpg) -->
+        <button
+          type="button"
+          onclick="openLightbox('gallery', 7)"
+          class="w-full block text-left group focus:outline-none"
+        >
+          <div class="w-full aspect-[4/5] rounded-[18px] border border-borderWarm bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+            <img
+              src="images/K47A6899.jpg"
+              alt="Bella raising her maroon graduation cap toward the Superstition Mountains"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+              <span class="text-[10px] tracking-[0.16em] uppercase text-maroon/70 mb-1">08 &middot; Vertical Feature</span>
+              <span class="text-[11px] font-medium text-ink">images/K47A6899.jpg</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Frame 9: Wide Golden-Hour Closing Feature (Landscape - K47A7209.jpg) -->
+        <button
+          type="button"
+          onclick="openLightbox('gallery', 8)"
+          class="w-full block text-left group focus:outline-none"
+        >
+          <div class="w-full aspect-[3/2] rounded-[18px] border border-goldBorder bg-surfaceSoft overflow-hidden transition group-active:scale-[0.99]">
+            <img
+              src="images/K47A7209.jpg"
+              alt="Bodee twirling Bella in front of the golden Superstition Mountains"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+              <span class="text-[10px] tracking-[0.16em] uppercase text-[#7C5C10] mb-1">09 &middot; Closing Feature</span>
+              <span class="text-[11px] font-medium text-ink">images/K47A7209.jpg</span>
+            </div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 5: WHAT'S NEXT?                        -->
+    <!-- ========================================== -->
+    <section id="tab-next" class="tab-view hidden">
+      <h2 class="font-serif text-[34px] font-medium text-ink leading-tight mb-1.5">
+        What’s Next?
+      </h2>
+      <p class="text-[13px] text-muted mb-6">
+        Career plans &amp; big milestones.
+      </p>
+
+      <!-- Card 1: Career / CORE Construction -->
+      <article class="bg-white border border-borderWarm rounded-[18px] p-5 mb-4">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-maroon bg-maroonSoft px-2.5 py-1 rounded-full mb-2.5">
+          Career &middot; Starting January 2027
+        </span>
+        <h3 class="font-serif text-[26px] font-medium leading-snug text-ink mb-2.5">
+          Joining the Marketing Team at CORE Construction
+        </h3>
+        <p class="text-[13.5px] text-muted leading-relaxed">
+          After interning with CORE Construction since March, I am so excited and proud to share that I’ve accepted a full-time offer joining their marketing team starting in January 2027! I’ve truly found my passion in AEC marketing and proposals, and I can’t wait to kick off my career right out of college.
+        </p>
+      </article>
+
+      <!-- Card 2: Engagement / Bodee & Bella -->
+      <article class="bg-white border border-goldBorder rounded-[18px] p-5 mb-4">
+        <span class="inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-[#7C5C10] bg-goldSoft px-2.5 py-1 rounded-full mb-2.5">
+          Engaged &middot; November 14, 2026
+        </span>
+        <h3 class="font-serif text-[28px] font-medium leading-tight text-ink mb-1">
+          Bodee &amp; Bella
+        </h3>
+        <p class="font-serif italic text-[17px] text-maroon mb-3">
+          These high school sweethearts are engaged!
+        </p>
+        <p class="text-[13.5px] text-muted leading-relaxed mb-4">
+          Bella and Bodee have been together since freshman year of high school, and these two have been inseparable since. Two apartments, two dogs, and now two diplomas later and they are just as in love as they were when they first met.
+        </p>
+
+        <!-- Engagement Photos (Stacked Wide + Portrait) -->
+        <div class="space-y-3 mb-4">
+          <!-- Photo 1: Wide Landscape (Superstition Mountains & Saguaro) -->
+          <button
+            type="button"
+            onclick="openLightbox('engagement', 0)"
+            class="w-full block relative aspect-[3/2] rounded-[14px] border border-goldBorder/80 bg-surfaceSoft overflow-hidden transition active:scale-[0.99]"
+          >
+            <img
+              src="images/K47A7255.jpg"
+              alt="Bodee and Bella engaged in front of the Superstition Mountains"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+              <span class="text-[10px] tracking-[0.14em] uppercase text-maroon/70 mb-1">Engagement &middot; Wide</span>
+              <span class="text-[11px] font-medium text-ink">images/K47A7255.jpg</span>
+              <span class="text-[10px] text-muted mt-0.5">Loads automatically once uploaded to GitHub</span>
+            </div>
+          </button>
+
+          <!-- Photo 2: Close-Up Portrait (Foreheads Touching & Ring) -->
+          <button
+            type="button"
+            onclick="openLightbox('engagement', 1)"
+            class="w-full block relative aspect-[4/5] rounded-[14px] border border-goldBorder/80 bg-surfaceSoft overflow-hidden transition active:scale-[0.99]"
+          >
+            <img
+              src="images/K47A7264.jpg"
+              alt="Close-up of Bodee and Bella smiling with engagement ring"
+              class="w-full h-full object-cover object-top"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full flex flex-col items-center justify-center text-muted px-4 text-center">
+              <span class="text-[10px] tracking-[0.14em] uppercase text-maroon/70 mb-1">Engagement &middot; Portrait</span>
+              <span class="text-[11px] font-medium text-ink">images/K47A7264.jpg</span>
+              <span class="text-[10px] text-muted mt-0.5">Loads automatically once uploaded to GitHub</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Soft, Sweet Wedding Fund Note -->
+        <div class="rounded-xl bg-goldSoft/60 border border-goldBorder/70 px-4 py-3.5 text-center">
+          <p class="text-[12.5px] text-muted leading-relaxed mb-2">
+            If you’d love to help us celebrate our next big chapter together, you can also contribute to our wedding fund.
+          </p>
+          <button
+            type="button"
+            onclick="goToVenmo()"
+            class="inline-flex items-center gap-1 text-[11px] font-semibold tracking-[0.12em] uppercase text-maroon hover:underline"
+          >
+            Celebrate Our Future &rarr;
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 3: Personal Letter to Mom & Dad -->
+      <article class="bg-surfaceSoft border border-borderWarm rounded-[18px] p-6">
+        <h3 class="font-serif text-[26px] font-medium leading-snug text-ink mb-3">
+          To Mom &amp; Dad
+        </h3>
+        <p class="font-serif italic text-[19px] text-ink/85 leading-relaxed mb-4">
+          “I want to give a huge thank you to my mom and dad. I truly couldn’t have done it without you both, thank you for all the love, support, and encouragement you’ve shown me every step of the way. Your belief in me has meant everything throughout these past four years, and I am so grateful to celebrate this milestone with you by my side.”
+        </p>
+        <p class="text-xs font-medium tracking-[0.12em] uppercase text-maroon">
+          &mdash; Love always, Bella
+        </p>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- BOTTOM NAVIGATION BAR                      -->
+  <!-- ========================================== -->
+  <nav
+    aria-label="Primary Navigation"
+    class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-borderWarm z-40 safe-bottom"
+  >
+    <div class="max-w-[480px] mx-auto grid grid-cols-5 px-1.5 py-2">
+      <button
+        type="button"
+        data-tab="home"
+        onclick="switchTab('home')"
+        class="nav-btn active flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 px-1 text-[10px] font-semibold bg-maroonSoft text-maroon transition"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          <polyline points="9 22 9 12 15 12 15 22" />
+        </svg>
+        <span>Home</span>
+      </button>
+
+      <button
+        type="button"
+        data-tab="day"
+        onclick="switchTab('day')"
+        class="nav-btn flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 px-0.5 text-[9px] leading-tight font-medium text-muted transition"
+      >
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span class="text-center">Ceremonies &amp; Celebrations</span>
+      </button>
+
+      <button
+        type="button"
+        data-tab="love"
+        onclick="switchTab('love')"
+        class="nav-btn flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 px-1 text-[10px] font-medium text-muted transition"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+        <span>Send Love</span>
+      </button>
+
+      <button
+        type="button"
+        data-tab="gallery"
+        onclick="switchTab('gallery')"
+        class="nav-btn flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 px-1 text-[10px] font-medium text-muted transition"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <circle cx="8.5" cy="8.5" r="1.5" />
+          <polyline points="21 15 16 10 5 21" />
+        </svg>
+        <span>Gallery</span>
+      </button>
+
+      <button
+        type="button"
+        data-tab="next"
+        onclick="switchTab('next')"
+        class="nav-btn flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 px-1 text-[10px] font-medium text-muted transition"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+          <path d="M6 12v5c3 3 9 3 12 0v-5" />
+        </svg>
+        <span>What’s Next?</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- MOBILE-FRIENDLY PHOTO LIGHTBOX             -->
+  <!-- ========================================== -->
+  <div
+    id="photo-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo Viewer"
+    class="fixed inset-0 z-50 hidden bg-black/92 backdrop-blur-sm flex flex-col justify-between p-5 safe-top safe-bottom"
+    onclick="handleLightboxBackdrop(event)"
+  >
+    <!-- Top Bar with Prominent 44x44px Close Button -->
+    <div class="w-full max-w-[480px] mx-auto flex items-center justify-between">
+      <span id="lightbox-counter" class="text-[11px] font-medium tracking-[0.16em] uppercase text-white/75">
+        1 / 9
+      </span>
+      <button
+        type="button"
+        onclick="closeLightbox()"
+        aria-label="Close photo"
+        class="w-11 h-11 rounded-full bg-white/15 border border-white/25 text-white flex items-center justify-center text-2xl leading-none transition active:scale-95 hover:bg-white/25"
+      >
+        &times;
+      </button>
+    </div>
+
+    <!-- Main Photo Frame -->
+    <div id="lightbox-stage" class="w-full max-w-[440px] mx-auto my-auto py-4">
+      <div class="w-full aspect-[4/5] max-h-[65vh] rounded-[18px] border border-white/20 bg-black/40 flex flex-col items-center justify-center overflow-hidden shadow-2xl">
+        <img id="lightbox-img" src="" alt="" class="hidden w-full h-full object-contain" />
+        <div id="lightbox-placeholder" class="w-full h-full bg-surfaceSoft flex flex-col items-center justify-center text-center px-6">
+          <p id="lightbox-badge" class="text-[11px] font-semibold tracking-[0.16em] uppercase text-maroon mb-2"></p>
+          <p id="lightbox-title" class="font-serif text-[28px] text-ink leading-tight mb-2"></p>
+          <p id="lightbox-subtext" class="text-xs text-muted">Photo loads once uploaded to GitHub</p>
+        </div>
+      </div>
+      <p id="lightbox-caption" class="font-serif italic text-[18px] text-white/90 text-center mt-4"></p>
+    </div>
+
+    <!-- Bottom Controls -->
+    <div id="lightbox-controls" class="w-full max-w-[440px] mx-auto flex items-center justify-between gap-3 pb-2">
+      <button
+        type="button"
+        onclick="stepLightbox(-1)"
+        class="flex-1 py-3 px-4 rounded-xl bg-white/12 border border-white/20 text-white text-xs font-medium tracking-[0.1em] uppercase transition active:bg-white/25"
+      >
+        &larr; Prev
+      </button>
+      <button
+        type="button"
+        onclick="stepLightbox(1)"
+        class="flex-1 py-3 px-4 rounded-xl bg-white/12 border border-white/20 text-white text-xs font-medium tracking-[0.1em] uppercase transition active:bg-white/25"
+      >
+        Next &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    class="fixed bottom-24 left-1/2 -translate-x-1/2 translate-y-4 bg-ink text-white text-xs font-medium px-4 py-2.5 rounded-full opacity-0 pointer-events-none transition-all duration-200 z-50 whitespace-nowrap shadow-lg"
+  >
+    Copied to clipboard!
+  </div>
+
+  <!-- ========================================== -->
+  <!-- INTERACTIVE APP LOGIC                      -->
+  <!-- ========================================== -->
+  <script>
+    /**
+     * Photo collections for the full-screen Lightbox.
+     */
+    const PHOTO_COLLECTIONS = {
+      hero: [
+        { badge: 'Class of 2026', title: 'Isabella Grace Giurlanda', caption: 'First Generation · B.S. in Digital Marketing', src: 'images/K47A7173.jpg' },
+      ],
+      gallery: [
+        { badge: '01 · Wide Feature', title: 'We Did It!', caption: 'Graduating side by side · Class of 2026', src: 'images/K47A7223.jpg' },
+        { badge: '02 · Portrait', title: 'Next Chapter', caption: 'Arizona State University · Tempe, AZ', src: 'images/K47A7179.jpg' },
+        { badge: '03 · Portrait', title: 'Cap & Tassel', caption: 'B.S. in Digital Marketing', src: 'images/K47A7006.jpg' },
+        { badge: '04 · Portrait', title: 'Desert Golden Hour', caption: 'Superstition Mountains, Arizona', src: 'images/K47A6972.jpg' },
+        { badge: '05 · Matted Frame', title: 'First Generation', caption: 'First Generation · Class of 2026', src: 'images/K47A6820.jpg' },
+        { badge: '06 · Editorial', title: 'Two Diplomas Later', caption: 'Bodee & Bella · ASU Class of 2026', src: 'images/K47A7204.jpg' },
+        { badge: '07 · Golden Hour', title: 'Celebrating Together', caption: 'So grateful for this chapter', src: 'images/K47A7191.jpg' },
+        { badge: '08 · Vertical Feature', title: 'Hats Off to ’26', caption: 'Forks Up!', src: 'images/K47A6899.jpg' },
+        { badge: '09 · Closing Feature', title: 'Golden Hour in the Desert', caption: 'Arizona State University · Class of 2026', src: 'images/K47A7209.jpg' },
+      ],
+      engagement: [
+        { badge: 'Engagement · Photo 1', title: 'Bodee & Bella', caption: 'Engaged November 14, 2026', src: 'images/K47A7255.jpg' },
+        { badge: 'Engagement · Photo 2', title: 'High School Sweethearts', caption: 'Two apartments, two dogs, and now two diplomas', src: 'images/K47A7264.jpg' },
+      ],
+    };
+
+    let activeCollectionKey = 'gallery';
+    let activePhotoIndex = 0;
+    let touchStartY = 0;
+    let touchStartX = 0;
+
+    /**
+     * Switches between the 5 main views and updates the bottom navigation bar.
+     */
+    function switchTab(tabName) {
+      const views = document.querySelectorAll('.tab-view');
+      views.forEach((view) => {
+        view.classList.add('hidden');
+        view.classList.remove('tab-animate');
+      });
+
+      const targetView = document.getElementById(`tab-${tabName}`);
+      if (targetView) {
+        targetView.classList.remove('hidden');
+        // Force reflow so the fadeSlideUp animation replays cleanly
+        void targetView.offsetWidth;
+        targetView.classList.add('tab-animate');
+      }
+
+      // Update active state in bottom nav
+      const navButtons = document.querySelectorAll('.nav-btn');
+      navButtons.forEach((btn) => {
+        const isTarget = btn.dataset.tab === tabName;
+        if (isTarget) {
+          btn.classList.add('bg-maroonSoft', 'text-maroon', 'font-semibold');
+          btn.classList.remove('text-muted', 'font-medium');
+        } else {
+          btn.classList.remove('bg-maroonSoft', 'text-maroon', 'font-semibold');
+          btn.classList.add('text-muted', 'font-medium');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /**
+     * Navigates to the Send Love tab and smoothly scrolls to the Venmo card.
+     */
+    function goToVenmo() {
+      switchTab('love');
+      setTimeout(() => {
+        const venmoCard = document.getElementById('venmo-card');
+        if (venmoCard) {
+          venmoCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 120);
+    }
+
+    /**
+     * Copies Bella's Venmo handle to the clipboard using a cross-browser fallback.
+     */
+    function copyVenmo(handle) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = handle;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, handle.length);
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(`Copied ${handle} to clipboard!`);
+      } catch (err) {
+        showToast(`Venmo: ${handle}`);
+      }
+    }
+
+    /**
+     * Displays a brief floating toast notification.
+     */
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    /**
+     * Opens the full-screen lightbox for a specific collection and photo index.
+     */
+    function openLightbox(collectionKey, index) {
+      const collection = PHOTO_COLLECTIONS[collectionKey];
+      if (!collection || !collection.length) return;
+
+      activeCollectionKey = collectionKey;
+      activePhotoIndex = index;
+      renderLightboxItem();
+
+      const lightbox = document.getElementById('photo-lightbox');
+      if (lightbox) {
+        lightbox.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    /**
+     * Renders the currently selected photo inside the lightbox.
+     */
+    function renderLightboxItem() {
+      const collection = PHOTO_COLLECTIONS[activeCollectionKey] || [];
+      const item = collection[activePhotoIndex];
+      if (!item) return;
+
+      const counterEl = document.getElementById('lightbox-counter');
+      const imgEl = document.getElementById('lightbox-img');
+      const placeholderEl = document.getElementById('lightbox-placeholder');
+      const badgeEl = document.getElementById('lightbox-badge');
+      const titleEl = document.getElementById('lightbox-title');
+      const captionEl = document.getElementById('lightbox-caption');
+      const controlsEl = document.getElementById('lightbox-controls');
+
+      if (counterEl) counterEl.textContent = `${activePhotoIndex + 1} / ${collection.length}`;
+      if (badgeEl) badgeEl.textContent = item.badge || '';
+      if (titleEl) titleEl.textContent = item.title || '';
+      if (captionEl) captionEl.textContent = item.caption || '';
+
+      // Hide Prev/Next buttons when viewing a single-photo collection (e.g., Home hero)
+      if (controlsEl) {
+        controlsEl.style.visibility = collection.length > 1 ? 'visible' : 'hidden';
+      }
+
+      if (imgEl && placeholderEl) {
+        imgEl.onload = () => {
+          imgEl.classList.remove('hidden');
+          placeholderEl.classList.add('hidden');
+        };
+        imgEl.onerror = () => {
+          imgEl.classList.add('hidden');
+          placeholderEl.classList.remove('hidden');
+        };
+        imgEl.alt = item.title || 'Graduation photo';
+        imgEl.src = item.src;
+      }
+    }
+
+    /**
+     * Steps forward or backward through the active lightbox photo collection.
+     */
+    function stepLightbox(delta) {
+      const collection = PHOTO_COLLECTIONS[activeCollectionKey] || [];
+      if (collection.length <= 1) return;
+      activePhotoIndex = (activePhotoIndex + delta + collection.length) % collection.length;
+      renderLightboxItem();
+    }
+
+    /**
+     * Closes the full-screen lightbox and restores page scrolling.
+     */
+    function closeLightbox() {
+      const lightbox = document.getElementById('photo-lightbox');
+      if (lightbox) {
+        lightbox.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    }
+
+    /**
+     * Closes the lightbox when tapping directly on the dark backdrop.
+     */
+    function handleLightboxBackdrop(event) {
+      if (event.target.id === 'photo-lightbox') {
+        closeLightbox();
+      }
+    }
+
+    // Keyboard support for Lightbox (Escape, Left/Right arrows)
+    document.addEventListener('keydown', (e) => {
+      const lightbox = document.getElementById('photo-lightbox');
+      if (!lightbox || lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+
+    // Touch gestures for Lightbox (swipe down to close, swipe left/right to browse)
+    const lightboxStage = document.getElementById('photo-lightbox');
+    if (lightboxStage) {
+      lightboxStage.addEventListener(
+        'touchstart',
+        (e) => {
+          if (e.touches.length === 1) {
+            touchStartY = e.touches[0].clientY;
+            touchStartX = e.touches[0].clientX;
+          }
+        },
+        { passive: true }
+      );
+
+      lightboxStage.addEventListener(
+        'touchend',
+        (e) => {
+          if (e.changedTouches.length !== 1) return;
+          const deltaY = e.changedTouches[0].clientY - touchStartY;
+          const deltaX = e.changedTouches[0].clientX - touchStartX;
+
+          if (deltaY > 80 && Math.abs(deltaY) > Math.abs(deltaX)) {
+            closeLightbox();
+          } else if (Math.abs(deltaX) > 60 && Math.abs(deltaX) > Math.abs(deltaY)) {
+            stepLightbox(deltaX < 0 ? 1 : -1);
+          }
+        },
+        { passive: true }
+      );
+    }
+
+    /**
+     * Seamless in-page Formspree submission for the Private Message form.
+     */
+    const messageForm = document.getElementById('private-message-form');
+    if (messageForm) {
+      messageForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const submitBtn = document.getElementById('submit-message-btn');
+        const confirmation = document.getElementById('form-preview-confirmation');
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+        }
+        if (confirmation) {
+          confirmation.classList.add('hidden');
+        }
+
+        try {
+          const response = await fetch(messageForm.action, {
+            method: 'POST',
+            body: new FormData(messageForm),
+            headers: { Accept: 'application/json' },
+          });
+
+          if (response.ok) {
+            messageForm.reset();
+            if (confirmation) {
+              confirmation.textContent = 'Thank you! Your private note has been sent straight to Bella.';
+              confirmation.classList.remove('hidden');
+            }
+          } else {
+            showToast('Could not send note—please try again.');
+          }
+        } catch (err) {
+          showToast('Network error—please check your connection.');
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send Private Message';
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
